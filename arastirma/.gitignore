@@ -1,0 +1,4 @@
+node_modules/
+cache/search.json
+run_after*.sh
+metin_yontem.html

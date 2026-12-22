@@ -1,0 +1,152 @@
+{
+  "p:com.ketchapp.stack": {
+    "dongu": "Kayan blok gelir, dokunursun; taşan kısım kesilir, kule daralır. Tam isabet bloğu korur ve seri yapar. Ölünce skor, görev ilerlemesi, yeni blok görünümü; tekrar oyna. Bir oyun 30–90 saniye.",
+    "para": "Her oyun sonunda geçiş reklamı, ödüllü reklamla devam; reklamsız paket ve kozmetik satın alma (₺37,99–1.039,99). Yeni 'Stack City' modu ve günlük görevlerle oturum sayısını artırıyor.",
+    "kanca": "Bir saniyede anlaşılan tek hareket + her tam isabette yükselen müzik notası. Renk geçişli minimal görüntü, ekran kaydında bile tatmin edici.",
+    "olumlu": "Görsellik, renk değişimi ve nota yükselmesi 'türün en iyisi' bulunuyor; internetsiz oynanması (metro, yolculuk) Türk yorumlarda özellikle övülüyor.",
+    "olumsuz": "50 yorumun 32'si reklamdan şikâyet ediyor: 'ilk oyundan itibaren reklama boğdu'. Reklamsız paketi alanların bir kısmı donma yaşıyor.",
+    "qp": ["Graphically the best out of all the stack games, the backgrounds and tiles changing colours is cool"],
+    "qn": ["oyun normalde keyifli ama o kadar sık reklam çıkıyor ki oyundan soğuyosunuz"],
+    "ders": "Kat Kat'ın mekaniği bununla birebir aynı; fark tema ve ilerleme. 'Oyun sırasında reklam yok' sözü, türün lideri karşısında gerçek bir artı. Bunu mağazada en üste yaz."
+  },
+  "p:com.block.juggle": {
+    "dongu": "8×8 tahtaya 3 parça sürükle, satır/sütun tamamla, kombo yap. Yer kalmayınca oyun biter; klasik (rekor) ve macera (bölüm) modları.",
+    "para": "Geçiş + ödüllü reklam (devam hakkı), satın alma ₺204,99–2.059,99. 6,1 milyon Play puanı; 1 milyar+ indirme. Aynı stüdyo 2026'da 'Lite' sürümle düşük donanımlı telefonları da topladı.",
+    "kanca": "Kombo patlaması ve 'tahta temizlendi' anı; düşünmeden oynanan ama 'bir el daha' dedirten kısa oturumlar. Mağaza görselleri büyük Türkçe yazılı ('Rahatla!', 'Kopamıyorsun!').",
+    "olumlu": "Kaygı ve uyku öncesi rahatlatma için oynandığı söyleniyor; reklamsız ek mini oyunlar takdir görmüş.",
+    "olumsuz": "30/50 yorum reklam, 17/50 'rekor yaklaşınca imkânsız parça veriyor' diyor. Güncelleme sonrası zorluk artışı ve uzun reklamlar sadık oyuncuyu kızdırıyor.",
+    "qp": ["I play this game to ease anxiety for social events, dr. appointments, etc."],
+    "qn": ["now the games are even harder, so they can force non-stop ads"],
+    "ders": "Zorluk eğrisini reklam için bükmek yorumlara hemen yansıyor. Kat Kat'ta 'adil oyun' ilkesi (rastgele değil, beceri) korunmalı ve yazılmalı."
+  },
+  "p:com.tripledot.blockbash": {
+    "dongu": "9×9 Sudoku ızgarasında blok yerleştirme, kombo ve 'blast'; bölümlerde hedef toplama, ödül olarak yapboz parçaları.",
+    "para": "Agresif geçiş reklamı + ödüllü reklam + satın alma (₺54,99–5.369,99). Tripledot'un diğer oyunlarından çapraz tanıtım.",
+    "kanca": "Ödül olarak resim tamamlama (koleksiyon), 'beyin yaşını test et' iddiası, parlak renk patlamaları.",
+    "olumlu": "Bölüm hedefleri ve klasik mod seçeneği, ödül olarak resim parçaları beğeniliyor.",
+    "olumsuz": "36/50 yorum reklam; Türk oyuncular kapatma tuşunun mağazaya yönlendirdiğini ('tuzak gibi') ve başka oyunun reklamında görüp yanıltıldıklarını yazıyor.",
+    "qp": ["Being rewarded with essentially jigsaw pieces to make little pictures is"],
+    "qn": ["tuzak gibi yapmışlar çarpıya da bassan indirme ekranına götürüyor"],
+    "ders": "Koleksiyon ödülü (resim tamamlama) Kat Kat'ın şehir/çini kozmetiğine çok uygun: her şehirde bir çini deseni parça parça tamamlansın."
+  },
+  "p:com.block.game.jigsaw.puzzles": {
+    "dongu": "Ahşap tahtadaki bir silüeti (kedi, balerin) blok parçalarıyla tam doldur; yüzlerce el yapımı bölüm ve ek bulmaca türleri.",
+    "para": "Ödüllü reklamla ipucu, sık geçiş reklamı, reklamsız paket (₺18,99–57,99).",
+    "kanca": "Tek doğru çözüm, 'aha' anı; sıcak ahşap görünüm ve el ikonuyla çok net reklam videosu.",
+    "olumlu": "Mantık yürütmeyi sevenler bağımlılık yaptığını söylüyor; çeşitli bulmaca türleri bir arada.",
+    "olumsuz": "31/50 reklam; reklamsızı alanlar bile ipucu için reklam izlemek zorunda kaldığından şikâyetçi.",
+    "qp": ["It makes you think logically about what angular blocks go where."],
+    "qn": ["even without ads all the time, get cheats when stuck requires, you guessed it, watching an ad"],
+    "ders": "Reklamsız paketi alana ödüllü avantajları da bedava ver; aksi hâlde en sadık (ödeyen) oyuncu en kızgın olanı oluyor."
+  },
+  "p:linkdesks.block.puzzle.classic.puzzlegames": {
+    "dongu": "Klasik blok bulmaca: sürükle-bırak, satır/sütun temizle, zaman sınırı yok. Ek mini oyunlar (birleştirme).",
+    "para": "Reklam + satın alma (₺45,99–1.659,99); döndürme hakkı gibi küçük avantajlar coinle.",
+    "kanca": "'Ücretsiz ve çevrimdışı, baskı yok' vaadi; büyük yaşlı kitleye sade arayüz.",
+    "olumlu": "Sade renkler, dikkat dağıtmayan görüntü, parça döndürme seçeneği.",
+    "olumsuz": "Reklamların geri gelmesi, oyunu yenisiyle değiştirme baskısı, 'rahatlatıcı' denip hızla zorlaşması.",
+    "qp": ["Colors are pretty. & not distracting. Really like this game."],
+    "qn": ["the rate of game play quickly shortens to just fill the board with broken holes"],
+    "ders": "Sade ve okunaklı arayüz, büyük yazı ve 'internetsiz' vurgusu geniş yaş aralığına ulaşıyor; Kat Kat'ın menüleri de bu sadelikte olmalı."
+  },
+  "p:com.secondarm.taptapdash": {
+    "dongu": "Karakter yolda koşar; dönüşte ve boşlukta dokun. 1.000 el yapımı bölüm, karakter kilitleri, günlük görev.",
+    "para": "Reklam + düşük fiyatlı satın alma (₺2,60–12,00). 2015'ten beri 50 milyon+ indirme.",
+    "kanca": "Ritimli tek dokunuş; 'geçmen gereken sadece 1000 seviye var' meydan okuması. 50 yorumluk ortalaması (4,2) blok ve tek dokunuş devlerinin hepsinden yüksek.",
+    "olumlu": "Bölüm bölüm ilerleme, uyumadan önce 'bir bölüm daha' alışkanlığı; Türk oyuncu '2019'un en iyi oyunu' diyor.",
+    "olumsuz": "100. bölümden sonra adaletsiz zorluk; bölümler bitince yeni içerik gelmemesi; kilitlenen karakterler.",
+    "qp": ["Before I go to sleep I have to complete a level"],
+    "qn": ["I am now quite bored of the game due to there being no new levels"],
+    "ders": "Sonsuz mod tek başına yetmez; Kat Kat'ın şehir hedefleri (Galata, Atakule) bölüm gibi çalışıyor. Yeni şehir paketleri düzenli gelmeli, yoksa içerik biten oyuncu gider."
+  },
+  "p:com.h8games.helixjump": {
+    "dongu": "Sarmal kuleyi döndür, top aşağı zıplasın; siyah platforma değme. Bölüm geçtikçe hız ve renk değişir, lig sıralaması.",
+    "para": "Ölümde geçiş reklamı, ödüllü reklamla ikinci şans, satın alma (₺69,99–3.649,99). 100 milyon+ indirme; Voodoo hiper-gündelik modeli.",
+    "kanca": "3 saniyede anlaşılan düşüş, parçalanma efekti; 2018'in en çok kopyalanan reklam videolarından biri.",
+    "olumlu": "Bağımlılık yapan hız, sadelik; oyuncular renk ve arka plan çeşitliliği istiyor.",
+    "olumsuz": "38/50 yorum reklam (ortalama 2,54★). Sıralama sisteminin 'uydurma' olduğu, reklamsız alınca ikinci şansın kaybolduğu yazılıyor.",
+    "qp": ["I love it! It's so addictive. May be you could add more colours."],
+    "qn": ["ardarda ölüyom gıcıklığına reklam koyuyorlar"],
+    "ders": "Her ölümde reklam türün en nefret edilen deseni. Kat Kat'ın reklamı oyun sonunda ve seyrek tutması doğru; sahte sıralama yerine gerçek 'Günün kulesi' tablosu güven verir."
+  },
+  "p:com.easybrain.block.puzzle.games": {
+    "dongu": "9×9 Sudoku ızgarası + blok yerleştirme; günlük meydan okuma, turnuvalar, sezonluk etkinlikler (resim tamamlama).",
+    "para": "Reklam + tek satın alma (₺499,99 reklamsız). Turnuva ve sezon etkinlikleriyle uzun süreli tutunma.",
+    "kanca": "Sudoku'nun tanıdıklığı + blok bulmacanın rahatlığı; ekran görüntülerinde Türk isimli liderlik tablosu ('Feride', 'Alparslan').",
+    "olumlu": "Zekâ ve eğlence birlikte; şaka modu; geliştiricinin sürekli denge güncellemesi.",
+    "olumsuz": "30/50 reklam, oyun içinde sesli banner reklam; geri alma ya da parça döndürme isteniyor.",
+    "qp": ["Hem zekanızı yükseltiyorsunuz hem de eğleniyorsunuz."],
+    "qn": ["Bir el oyunun içinde 10 tane reklam olur mu ya."],
+    "ders": "Turnuva + sezonluk etkinlik + yerelleştirilmiş görsel (Türk isimler) Türk oyuncuyu içeride tutuyor. Kat Kat'ın 'Günün kulesi' turnuvaya dönüşebilir."
+  },
+  "p:com.retiversegames.cranecity": {
+    "dongu": "Vinçte sallanan bloğu tam zamanında bırak, kuleyi yükselt; mükemmel bırakışlar kombo ve FEVER serisi açar. Kuleler New York gibi ünlü şehirlerin haritasını inşa eder; 250+ seviye, tatil etkinliği.",
+    "para": "Reklam + satın alma ($0,99–15,99). Yorumlarda 'hiç reklam yok' övgüsü: yeni çıktığı için reklamı az tutuyor.",
+    "kanca": "Vinç + şehir haritası meta'sı: her kule bir semte dönüşüyor. Mağaza görselleri büyük başlıklı ('Drop it perfectly!', 'Build New York!', 'FEVER STREAK!').",
+    "olumlu": "13 yorumun ortalaması 4,92; reklamsızlık ve aileyle oynama övülüyor.",
+    "olumsuz": "Henüz anlamlı olumsuz yorum yok (oyun 20 Kasım 2026'da çıktı).",
+    "qp": ["hiç reklam Yok çok güzel Çok teşekkür ederim"],
+    "qn": [],
+    "ders": "Kat Kat'ın en doğrudan rakibi ve 1 ayda 5.000+ indirmeye ulaştı. Farkı: şehir haritası meta'sı, FEVER serisi ve yazılı mağaza görselleri. Kat Kat'ta bunların üçü de eksik ya da görünmüyor."
+  },
+  "p:com.BeresnevGames.Knife": {
+    "dongu": "Bıçağı çevirip hedefe saplanacak şekilde fırlat; kombo, 7 mekân, yüzlerce bıçak koleksiyonu.",
+    "para": "Reklam + satın alma (₺4,09–409,99), yıllık abonelik teklifi; 30 dakikada bir bedava coin.",
+    "kanca": "Fizikli tek hareket, koleksiyon tutkusu (efsanevi kılıçlar). Türkçe mağaza görselleri ('Hedefi vur!').",
+    "olumlu": "Kaliteli tasarım, internetsiz ve düşük donanımda çalışması, PvP olmadan rahatlatıcı olması.",
+    "olumsuz": "26/50 reklam; reklamsızı alana bile 99,99$'lık abonelik baskısı.",
+    "qp": ["No pvp, no enemies, just throwing knives. It's relaxing."],
+    "qn": ["Reklam izlemek için reklam izliyoruz"],
+    "ders": "Koleksiyon kozmetiği (bıçak = Kat Kat'ta kubbe/çatı/çini) satın almanın ana motoru. Abonelik baskısı yapma."
+  },
+  "p:com.puzzlegames.puzzlebrickslegend": {
+    "dongu": "Klasik blok bulmaca; renk değişimleri ve sürpriz parçalarla çeşitlilik.",
+    "para": "Reklam + tek satın alma (₺249,99). Kullanıcı edinimi çok agresif reklam ağlarıyla yapılıyor.",
+    "kanca": "Kombo ve renk patlaması; 'ister 2 dakika ister 2 saat'.",
+    "olumlu": "Rahatlatıcı, parça değişimleri ilgiyi canlı tutuyor.",
+    "olumsuz": "Yorumların büyük kısmı oyundan değil reklamından: başka oyunlarda gösterilen reklamı kazara yükleme yaptırıyor ('50 kazara indirme').",
+    "qp": ["Interesting block game. It is nice to wind down"],
+    "qn": ["One of the most obnoxious advertising strategies I've ever seen."],
+    "ders": "Yüksek indirme sayısı her zaman memnuniyet demek değil: bu oyunun talebi kısmen saldırgan reklam ağından geliyor. Tek kişilik stüdyo bu yolla rekabet edemez; organik ASO ve paylaşım şart."
+  },
+  "p:com.zeek.citybloxx": {
+    "dongu": "Vinçten sallanan bina bloğunu bırak, kuleyi düz tut; kuleler şehir ızgarasında yer alır, komşu renk kuralları (şehir modu). Nokia döneminin klasiğinin yeniden yorumu.",
+    "para": "Sık geçiş reklamı + tek satın alma (₺32,99).",
+    "kanca": "Nostalji: 'dedemin eski Nokia'sında oynardım'. Vinç sallanması + şehir kurma birleşimi.",
+    "olumlu": "Anılar ve klasiğin hissi; şehir yerleşimi bulmacası.",
+    "olumsuz": "34/50 reklam; oyunun ortasında reklam, rekora yaklaşınca reklam, reklam yüklenmeyince ilerleyememe. 3,79★.",
+    "qp": ["Dedemin eski Nokia'sında çok oynardım. Yeniden oynayabilmek çok güzel."],
+    "qn": ["an ad would pop out in the middle of the game. While you're stacking blocks"],
+    "ders": "Vinçli bina istiflemeye talep var ve nostalji Türkiye'de güçlü. Kat Kat'ın 'oyun ortasında reklam yok' kuralı bu oyunun en büyük şikâyetini çözüyor; şehir yerleşimi meta'sı ise eklenmeli."
+  },
+  "p:com.tripledot.woodoku": {
+    "dongu": "Ahşap görünümlü 9×9 ızgarada blok bulmaca; seyahat turları ve zaman sınırlı etkinlikler.",
+    "para": "Reklam + satın alma (₺21,99–2.199,99). 100 milyon+ indirme.",
+    "kanca": "Sıcak ahşap estetiği ve ASMR sesleri; 'beyin yaşı' ölçümü.",
+    "olumlu": "Çevrimdışı oynanabilmesi, sade kural; etkinlikler.",
+    "olumsuz": "Bu örneklemde en düşük ortalama (1,72★): 36/50 reklam, takılma, tarayıcı açan reklamlar. Bir Türk oyuncu Türkçe olmadığı için sildiğini yazmış.",
+    "qp": ["çevrimdışı oynanabiliyor reklamsız (bu değişirse notum değişebilir)"],
+    "qn": ["türkçe dil desteği olmadığı için oynamadan hemen sildim"],
+    "ders": "Türkçe yerelleştirme Türkiye'de silinmeme sebebi. Kat Kat'ın baştan Türkçe ve Türk kültürüyle yapılmış olması büyük oyunların kaçırdığı bir avantaj."
+  },
+  "i:1456732568": {
+    "dongu": "Helix Jump türü: dönen platformları basılı tutarak parçala, siyaha değme. Top yerine farklı nesneler seçilebiliyor.",
+    "para": "App Store'da ücretsiz; reklamsız satın alma ve ödüllü reklam (yorumlardan). Play kaydı veri setimizde yok.",
+    "kanca": "Basılı tut-bırak ritmi ve parçalanma tatmini; 848 bin App Store puanı.",
+    "olumlu": "Renkli, rahatlatıcı, nesne değiştirme yaratıcı bulunuyor.",
+    "olumsuz": "İnternet yokken açılmıyor, reklamsız alındıktan sonra da reklam seçenekleri çocukları kandırıyor, takılmalar.",
+    "qp": ["It's super colorful and I love how you can change the object you're using"],
+    "qn": ["the game doesn't let you play it when there's no internet signal found"],
+    "ders": "İnternetsiz çalışmak bir özellik olarak yazılmalı; Kat Kat çevrimdışı çalışıyorsa mağaza açıklamasının ilk satırında olmalı."
+  },
+  "p:com.blockblast.lite": {
+    "dongu": "Block Blast'ın aynısı, daha küçük uygulama; kendi fotoğrafını blok arka planı yapma modu.",
+    "para": "Yalnızca reklam (satın alma yok).",
+    "kanca": "'Daha hafif, daha hızlı': düşük donanım ve sınırlı veri paketine sahip kullanıcıyı hedefliyor. Eylül 2026'da çıktı, 3 ayda 10 milyon+.",
+    "olumlu": "Hafiflik, kişisel resim modu; yılbaşı etkinliği isteniyor.",
+    "olumsuz": "Rekora yaklaşınca 'imkânsız parça' iddiası, Android'de görünmeyen resim yükleme özelliği.",
+    "qp": ["I wish there was a Christmas update for Christmas coming up!"],
+    "qn": ["When you are close to a high score the game often deals you a provably impossible set of pieces."],
+    "ders": "Uygulama boyutu bir pazarlama başlığı olabilir: Türkiye, Hindistan, Endonezya'da düşük depolamalı telefonlar çok. Kat Kat'ın APK boyutu küçükse bunu söyle."
+  }
+}

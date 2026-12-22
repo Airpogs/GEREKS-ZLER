@@ -1,0 +1,252 @@
+{
+ "headline": "Kule istifleme kalabalık. Kat Kat'ın sorunu fikir değil, görünürlük.",
+ "lede": "Google Play ve App Store'da 19 kelime × 7 ülke aramasıyla 2.332 oyun kaydı tarandı; elekten geçen 195 tekil oyun dokuz ölçütle puanlandı. 48 oyun TUTAR, 112 BELKİ, 35 TUTMAZ çıktı. Kat Kat 6,7 puanla BELKİ: modeli, teması ve yapılabilirliği güçlü, ama 15 günde 20 indirmeyle talep neredeyse sıfır.",
+ "findings": [
+  {
+   "b": "İSTİFLEME TÜRÜ DOYMUŞ: ANA GRUPTAKİ 148 OYUNUN 48'İ YALNIZCA 2026'DA ÇIKTI, ARAMALARDA 62 OYUN BİREBİR 'STACK TOWER', 'BLOCK STACK' GİBİ AYNI ADI TAŞIYOR.",
+   "s": "Büyük hitler eski: Stack (2016, 50 milyon+), Cat Stack (2018, 1 milyon+), Perfect Tower (2018, 1 milyon+). 2025'ten beri çıkan 56 istifleme oyunundan Play'de 10.000 indirmeyi geçen yalnızca 3 tane var. Yeni gelenlerin hızlı büyüyeni Crane City (Kasım 2026, ilk ayda 5.000+): o da vinç + şehir haritası meta'sıyla ayrışıyor."
+  },
+  {
+   "b": "'KAT KAT' ADI 27 AYRI MAĞAZA KAYDINDA GEÇİYOR. KAT KAT 20 İNDİRMEDE; AYNI MEKANİKLİ 'KAT KAT: KULE KUR' 658, TÜRK TEMALI 'KAT KAT: MÜTEAHHİTLİK OYUNU' İLK HAFTASINDA 1.000+.",
+   "s": "Kayıtların 2'si kelime oyunu, gerisi büyük ölçüde kule ve inşaat oyunu; yaklaşık 15 geliştirici aynı adı kullanıyor; bazıları aynı oyunu Almanca ve Endonezce başlıklarla ayrı kayıt olarak yayınlıyor ('Kat Kat: Turm stapeln', 'Kat Kat: Susun Menara'). 'Kat Kat' yazan oyuncu Room 1UP'ı bulamaz; ayırt edici başlık, ikon ve görseller şart."
+  },
+  {
+   "b": "TUTAN 48 OYUNUN 32'Sİ KOMŞU TÜRDEN: BLOK BULMACA (ORT. 7,5) VE TEK DOKUNUŞ (7,3), SAF KULE İSTİFLEMEDEN (5,8) VE VİNÇ/BİNA İSTİFLEMEDEN (6,0) ÇOK DAHA GÜÇLÜ.",
+   "s": "Medyan aylık indirme: blok bulmaca ~1,1 milyon, tek dokunuş ~450 bin, kule istifleme ~550, vinç/bina ~280. Blok bulmacada 15 oyunun 13'ü TUTAR. Talep büyük ama devlerle dolu; tek kişilik stüdyo ancak Türkçe ve kültürel kimlikle ayrışabilir."
+  },
+  {
+   "b": "OYUNCULARIN 1 NUMARALI ŞİKÂYETİ REKLAM: EN İYİ 15 OYUNUN 713 YORUMUNUN %58'İ REKLAMDAN SÖZ EDİYOR. REKLAMSIZLIĞI ÖVÜLEN TEK OYUN YENİ ÇIKAN CRANE CITY.",
+   "s": "Sık tekrarlanan desenler: her ölümde reklam, oyunun ortasında reklam, reklamsızı satın alana yine reklam, rekora yaklaşınca 'imkânsız parça'. Kat Kat'ın 'oyun sırasında asla reklam yok' kuralı gerçek bir satış argümanı ama mağaza sayfasında öne çıkmıyor."
+  },
+  {
+   "b": "KAT KAT 195 OYUN İÇİNDE 62. (6,7 BELKİ). AYDA ~1.000 İNDİRME VE 4,5 PUANLA TUTAR'A (~7,6) ÇIKAR: EKSİK OLAN OYUN DEĞİL, MAĞAZA VİTRİNİ VE ŞEHİR META'SI.",
+   "s": "Para modeli (9), canlılık (10), Kat Kat yakınlığı (10), Türkiye uygunluğu (9) zaten tavan. Mağaza görselleri yazısız oyun içi ekranlar (ilki bir menü listesi), Play'de henüz tek puan yok. Rakipler büyük başlıklı görseller, PERFECT/FEVER kombo şovu ve şehir haritası meta'sı kullanıyor."
+  }
+ ],
+ "tutan": [
+  {
+   "b": "3 saniyede anlaşılan tek hareket.",
+   "s": "Dokun (Stack, Tap Tap Dash), sürükle-bırak (Block Blast), basılı tut (Helix Jump, Stack Ball). TUTAR'ların hepsinde reklam videosu puanı 8 ve üstü."
+  },
+  {
+   "b": "Reklam + satın alma birlikte.",
+   "s": "Modeli görünen TUTAR'ların %79'u ikisini birlikte kullanıyor: geçiş + ödüllü reklam, reklamsız paket ve kozmetik."
+  },
+  {
+   "b": "Hiç durmayan güncelleme.",
+   "s": "TUTAR'ların hiçbiri 2 yıldan uzun süredir güncellenmemiş değil. Blockudoku sezonluk etkinlik, Crane City tatil etkinliği, Stack yeni 'Stack City' modu ekliyor."
+  },
+  {
+   "b": "Ödüllendiren kombo anı.",
+   "s": "Stack'te yükselen nota, Crane City'de FEVER serisi, Cozy Stack'te 'PERFECT ×16', blok bulmacada 'Combo Blast'. Bu an hem tutundurur hem reklam videosunun ta kendisidir."
+  },
+  {
+   "b": "Bir meta katmanı.",
+   "s": "Koleksiyon (Flippy Knife bıçakları, Woodoku Blast resim parçaları), harita (Crane City'nin New York'u), turnuva ve sezon (Blockudoku), biyomlar (Cozy Stack)."
+  },
+  {
+   "b": "'İnternetsiz' ve 'hafif' olduğunu söylemek.",
+   "s": "Block Blast kısa açıklamasında 'internetsiz oyunlar' diyor; Block Blast Lite 'daha hafif' vaadiyle 3 ayda 10 milyon+ oldu. Türk yorumcular metroda oynayabilmeyi övüyor."
+  },
+  {
+   "b": "Yerelleştirilmiş, büyük yazılı mağaza görselleri.",
+   "s": "Block Blast 'Rahatla!', Flippy Knife 'Hedefi vur!', Blockudoku Türk isimli liderlik tablosu gösteriyor. Görsel, oyunun 3 saniyelik vaadini yazıyla tekrar ediyor."
+  }
+ ],
+ "tutmayan": [
+  {
+   "b": "Terk edilmiş.",
+   "s": "35 TUTMAZ oyunun 31'i 2 yıldan uzun süredir güncellenmiyor. Mağaza algoritması ve oyuncu, güncellenmeyen oyunu unutuyor."
+  },
+  {
+   "b": "Geçmiş bir modaya bağlanmak.",
+   "s": "2020–2023 hiper-gündelik 'stack runner' dalgası (Burger Stack Runner 3D, Shoes Stack 3D - Sneakers Run, Bullet Stack Run, Nail Runner 3D…) bugün talepsiz; 7 TUTMAZ bu türden."
+  },
+  {
+   "b": "Kimliksiz isim ve görünüm.",
+   "s": "'Tower Stack', 'Stack Tower', 'Pile', 'Stacker' gibi adlar; aramalarımızda 62 oyun birebir aynı jenerik adı taşıyor. Kimse bunları adıyla arayıp bulamaz."
+  },
+  {
+   "b": "Ölçülemeyecek kadar küçük talep.",
+   "s": "TUTMAZ'ların çoğu yalnızca App Store'da ve bir avuç puanla kalmış; ilk aylarda ivme kazanamayan oyun bir daha kazanmıyor."
+  },
+  {
+   "b": "Para modeli görünmüyor ya da tek ayaklı.",
+   "s": "Play'dekilerde çoğunlukla yalnızca reklam var; App Store'dakilerde model mağazadan okunamıyor (bu raporda bu kayıtlar para puanında 5 aldı, puanı biraz aşağı çekiyor)."
+  },
+  {
+   "b": "Reklamla oyunu bölmek (büyükler bile cezasını yorumda ödüyor).",
+   "s": "City Bloxx 3,79★, Tahtadoku 1,72★ yorum ortalaması: oyunun ortasında reklam, kapatma tuşunun mağazaya yönlendirmesi, uzun ve atlanamayan videolar."
+  }
+ ],
+ "karneLede": "Kat Kat 195 oyun içinde 62. sırada, 6,7 ile BELKİ. Para modeli, canlılık, yakınlık, video gücü ve Türkiye uygunluğu en iyi rakiplerle aynı seviyede; tek büyük açık talep (0,6/10). Ayda ~1.000 indirme ve 4,5 puan, Kat Kat'ı ~7,6 ile TUTAR'a taşır.",
+ "rivals": [
+  "p_com_ketchapp_stack",
+  "p_com_retiversegames_cranecity",
+  "p_com_zeek_citybloxx",
+  "p_com_fullfat_cs",
+  "p_com_bouncycomet_cozystack"
+ ],
+ "oneriler": [
+  {
+   "b": "Mağaza görsellerini baştan yap.",
+   "s": "İlk görsel: yükselen kule + büyük yazı 'Galata Kulesi'ni geçebilir misin?'. Sonra 'Tam isabet!', '12 Türk şehri', 'İnternetsiz', 'Oyun ortasında reklam yok'. Şu an ilk görsel bir menü listesi. Rakiplerin hepsi yazılı, 9:16 görsel kullanıyor; 15 saniyelik dikey bir tanıtım videosu ekle.",
+   "etki": "Etkilediği ölçüt: talep (%20)."
+  },
+  {
+   "b": "Adı ayırt edici yap: 'Kat Kat' tek başına 27 kayıttan biri.",
+   "s": "Başlığa tür kelimesi ve Türkiye bağı ekle (ASO bölümündeki öneri), ikonda turuncu-çini bir imza kullan ki aramada 'Kat Kat: Kule Kur'la karışmasın.",
+   "etki": "Talep (%20)."
+  },
+  {
+   "b": "İlk 50 puanı topla.",
+   "s": "Yeni rekor ya da yeni şehir açıldığında Play In-App Review penceresini göster (oturum başına en fazla bir). Puansız oyun aramada da dönüşümde de geride kalıyor.",
+   "etki": "Memnuniyet (%10) ve talep."
+  },
+  {
+   "b": "'Oyun sırasında reklam yok'u vaat olarak yaz ve koru.",
+   "s": "Kısa açıklamaya koy. Reklamsız paketi alanlara ödüllü avantajları (nazar boncuğu, çift tuğla) da bedava ver: Cat Stack, Helix Jump ve BlockPuz'un en kızgın yorumları ödeyip yine reklam görenlerden.",
+   "etki": "Memnuniyet, para (%15)."
+  },
+  {
+   "b": "Şehir haritası meta'sı ekle.",
+   "s": "Her biten kule şehrin silüetine eklensin; Balat'ın sokağı, Kapadokya'nın vadisi dolsun. Crane City'nin New York haritası ve City Bloxx'un şehir ızgarası en güçlü rakiplerin ortak noktası.",
+   "etki": "Tutundurma, canlılık."
+  },
+  {
+   "b": "Tam isabet şovunu büyüt.",
+   "s": "Seri arttıkça büyüyen yazı ('Maşallah ×5!'), saz notası yükselmesi, kısa titreşim, 5 seride 'FEVER' benzeri hızlı mod. Bu an hem oyuncuyu tutar hem reklam videosunu taşır.",
+   "etki": "Reklam videosu (%5), memnuniyet."
+  },
+  {
+   "b": "Bayram ve özel gün takvimi.",
+   "s": "Yılbaşı, Ramazan Bayramı, 23 Nisan, 19 Mayıs, 29 Ekim için 1–2 haftalık tema + görev. 29 Ekim afişi zaten var; bunu düzenli bir takvime çevir ve her etkinlikte mağaza görselini güncelle.",
+   "etki": "Canlılık (%10), talep."
+  },
+  {
+   "b": "Paylaşılabilir an.",
+   "s": "Rekor ya da 'Kız Kulesi'ni geçtim' anında 9:16 görsel/klip oluştur, tek tuşla paylaştır. TikTok ve Instagram'da organik dağıtım, tek kişilik stüdyonun reklam bütçesinin yerini tutar.",
+   "etki": "Talep."
+  },
+  {
+   "b": "Dil bazlı mağaza kayıtları: İngilizce, Almanca, Endonezce.",
+   "s": "Rakipler aynı oyunu ayrı uygulama olarak çoğaltıyor; bunun yerine aynı uygulamaya dil bazlı mağaza kaydı ekle (Play bunu destekliyor). Türk turizmi teması yurtdışındaki Türkler ve turistler için de çekici.",
+   "etki": "Talep, rekabet."
+  },
+  {
+   "b": "'Günün kulesi'ni haftalık sıralamaya çevir.",
+   "s": "Play Games Services ile gerçek, sıfırlanmayan bir liderlik tablosu. Helix Jump'ın 'uydurma sıralama' şikâyetinin tersi: adil ve şeffaf.",
+   "etki": "Tutundurma, memnuniyet."
+  }
+ ],
+ "asoLede": "Rakip başlıklarında İngilizcede 'stack', 'tower', 'block', 'build'; Türkçede 'kule', 'blok', 'oyun', 'kat' baskın. 'Kat Kat' adı 27 kayıtta geçtiği için tek başına ayırt edici değil: başlık marka + tür kelimesi + Türkiye bağını birlikte taşımalı. Google Play başlığı en fazla 30, kısa açıklama 80 karakter; App Store adı 30, alt başlık 30, anahtar kelime alanı 100 karakter.",
+ "ideas": [
+  {
+   "ad": "Çini Blok",
+   "konsept": "Woodoku tarzı blok yerleştirme; tamamlanan satırlar İznik çinisi desenlerini parça parça ortaya çıkarır, şehir paketleriyle yeni desenler gelir.",
+   "neden": "Komşu türlerin en güçlüsü (ort. 7,5, medyan ayda ~1,1 milyon indirme). En büyük şikâyetler (agresif reklam, Türkçe yok, 'rekora yaklaşınca imkânsız parça') tek kişilik bir stüdyonun 'adil, Türkçe, reklamı bölmeyen' vaadiyle çözülebilir.",
+   "sure": "3–4 hafta"
+  },
+  {
+   "ad": "Kat Kat Apartmanı",
+   "konsept": "Her katı bir daire ya da dükkân olan apartmanı yönettiğin boşta ilerleme oyunu: kapıcı, çay ocağı, komşular, aidat; Kat Kat'ın kat görselleri yeniden kullanılır.",
+   "neden": "Kule işletme oyunlarına talep var (Tower Craft 50 milyon+, Pocket Tower 5 milyon+) ve Türk inşaat teması tutuyor: 'Kat Kat: Müteahhitlik Oyunu' ilk haftasında 1.000+. Türk apartman kültürüyle yapılmış bir örnek yok.",
+   "sure": "6–8 hafta"
+  },
+  {
+   "ad": "Vinç Mahallesi (Kat Kat modu)",
+   "konsept": "Vinçten sallanan binayı bırak, biten binalar mahalle haritasında yerini alsın; komşu bina kuralları bulmaca katmanı ekler.",
+   "neden": "Vinçli bina istifleme + şehir yerleşimi oyunu 2023'te yeniden yayınlanıp 1 milyon+ oldu ama 3,79★ ve reklam şikâyetiyle dolu; Crane City aynı fikirle ilk ayında 5.000+. Ayrı oyun yerine Kat Kat'a mod olarak eklenebilir.",
+   "sure": "2–3 hafta"
+  },
+  {
+   "ad": "Çay Bardağı Kulesi",
+   "konsept": "Fizikli istifleme: çay bardağı, simit, lokum, nar gibi Türk nesnelerini döndürüp bırakarak dengede tut, devrilmeden en yükseğe çık.",
+   "neden": "Fizikli sevimli istifleme hâlâ talep görüyor (Cat Stack 1 milyon+, ayda ~14 bin; Popsicle Stack 79 bin, Coffee Stack 13 bin App Store puanı) ve 4,5★ civarında memnuniyet var; Türk nesneleriyle yapılmışı yok.",
+   "sure": "2–3 hafta"
+  },
+  {
+   "ad": "Simitçi Koşusu",
+   "konsept": "Tap Tap Dash tarzı tek dokunuş yol oyunu: İstanbul sokaklarında dönüşlerde dokun, simit tablası devrilmesin; her semt bir bölüm paketi.",
+   "neden": "Tek dokunuş türü ortalama 7,3 ve 15 oyunun 13'ü TUTAR; Tap Tap Dash'in 50 yorumluk ortalaması (4,2) blok ve tek dokunuş devlerinin hepsinden yüksek ve oyuncular yeni bölüm istiyor. El yapımı bölüm gerektirdiği için bölüm üretecini Claude Code ile yazmak şart.",
+   "sure": "3–4 hafta"
+  }
+ ],
+ "nextHtml": "\n<p class=\"big\">Öneri: <span class=\"acc\">Çini Blok</span>. Türkçe, adil ve reklamı oyunu bölmeyen bir blok yerleştirme bulmacası; tamamlanan satırlar İznik çinisi desenlerini ortaya çıkarır.</p>\n<div class=\"list2\">\n<div>\n<h3>Neden bu</h3>\n<ul class=\"clean\">\n<li><b>Elekte en yüksek tür.</b> Blok yerleştirme ortalaması 7,5; incelenen 15 oyunun 13'ü TUTAR. Medyan aylık indirme ~1,1 milyon (istiflemede ~550).</li>\n<li><b>Devlerin açığı belli.</b> Yorumların %58'i reklam şikâyeti; blok bulmacada ayrıca 'rekora yaklaşınca imkânsız parça' ve 'Türkçe yok, sildim' yorumları var. Garantili yerleşebilir parça üreteci + Türkçe + oyun ortasında reklam yok, üçü de tek kişiyle yapılabilir.</li>\n<li><b>Kat Kat'tan miras.</b> Çini desenleri, şehir paketleri, tuğla ekonomisi ve dükkân kodu yeniden kullanılır; iki oyun birbirini tanıtır.</li>\n<li><b>Claude Code'a uygun.</b> 2D, çevrimdışı, sunucusuz; bölüm tasarımı gerektirmez (klasik mod sonsuz, günlük bulmaca tohumla üretilir).</li>\n<li><b>Risk:</b> Rekabet çok yüksek (aramalarımızda 300+ blok bulmaca kaydı) ve devler reklamla kullanıcı satın alıyor. Ayrışma yalnızca kimlikle olur: Türk motifi, adil oyun sözü, Kat Kat'tan çapraz tanıtım.</li>\n</ul>\n<p class=\"small mute\">Alternatif: Kat Kat markasını büyütmek öncelikse \"Kat Kat Apartmanı\" (Türk apartman kültürüyle kule işletme). Talep kanıtı var ama yapımı 2 kat uzun.</p>\n</div>\n<div>\n<h3>Yol haritası (6 hafta)</h3>\n<ol class=\"steps\">\n<li><b>Hafta 1 · Çekirdek:</b> 8×8 ızgara, sürükle-bırak, satır/sütun temizleme, kombo; her üçlü parça setinde en az bir yerleşebilir parça garantisi.</li>\n<li><b>Hafta 2 · Kimlik:</b> Çini deseni ortaya çıkarma meta'sı; İznik, Kütahya, Topkapı paketleri; günün bulmacası (tarih tohumlu).</li>\n<li><b>Hafta 3 · Gelir:</b> Ödüllü reklam (döndürme, geri alma, devam), geçiş reklamı yalnızca oyun sonunda ve 3. elden sonra; reklamsız paket + desen paketleri; reklamsız alana ödüllüler bedava.</li>\n<li><b>Hafta 4 · His:</b> Kombo şovu, ney/saz ses katmanı, haptik; Türkçe + İngilizce; küçük uygulama boyutu, internetsiz.</li>\n<li><b>Hafta 5 · Test:</b> Play kapalı test (kişisel geliştirici hesaplarında yeni uygulama için 12 test kullanıcısı / 14 gün şartı olabilir; Kat Kat'ta yaşanan süreci baştan planla), çökme ve denge düzeltmeleri.</li>\n<li><b>Hafta 6 · Vitrin ve yayın:</b> Büyük yazılı Türkçe görseller, 15 sn dikey video, Kat Kat içinden çapraz tanıtım; hedefler: 1. gün tutundurma %35+, puan 4,5+.</li>\n</ol>\n</div>\n</div>",
+ "iosHtml": "\n<p class=\"big\">Kısa cevap: <span class=\"acc\">Evet, ama Play'deki vitrin düzeldikten sonra.</span> App Store'da tür aynı kalabalıklıkta ve 'Kat Kat' adı orada da dolu.</p>\n<div class=\"list2\">\n<div>\n<h3>Benzer oyunların App Store'daki durumu</h3>\n<ul class=\"clean\">\n<li>Ana gruptaki 148 oyunun 97'sinin App Store kaydı, 66'sının Play kaydı var; Kat Kat'ın en iyi 16 TUTAR rakibinin 10'u App Store'da da yayında.</li>\n<li>App Store'da en çok puan alan istifleme oyunları 2016–2022 hiper-gündelik dalgasından: Popsicle Stack 79.281 puan (2022), Stack 61.989 (2016), Stacky Bird 22.379 (2020), Perfect Tower 19.732 (2017), Coffee Stack 13.462 (2021); hepsi 4,4–4,7★.</li>\n<li>2026'da çıkan istifleme oyunlarının App Store puan sayıları çoğunlukla 0–10 arasında. App Store TR'de 'Kat Kat' adını taşıyan en az 10 kayıt var (en çok puanlısı Müteahhitlik Oyunu, 10 puan).</li>\n<li>App Store indirme sayısı vermez; bu raporda talep göstergesi olarak puan sayısı kullanıldı ve puan sayısı ülke bazlıdır (en yüksek ülke alındı).</li>\n</ul>\n</div>\n<div>\n<h3>Kat Kat için notlar</h3>\n<ul class=\"clean\">\n<li><b>Adı şimdi ayır.</b> App Store'da uygulama adı benzersiz olmalı; 'Kat Kat: Tower Stack', 'Kat Kat: Dünya Kuleleri', 'KatKat: Kule Yapma Oyunu' alınmış. App Store Connect'te kayıt açmak adı tutar.</li>\n<li><b>Sıra:</b> Önce Play'de görseller, başlık ve ilk 50 puan; 4 hafta tutundurma verisi. Sonra App Store'a aynı vitrinle çık.</li>\n<li><b>Maliyet:</b> Yıllık 99 $ Apple Developer üyeliği, iOS derlemesi için Mac ya da bulut derleme (Kat Kat'ın teknolojisi bu raporda incelenmedi), App Review süreci.</li>\n<li><b>Reklam:</b> iOS'ta kişiselleştirilmiş reklam için ATT izni gerekir; izin vermeyen kullanıcıda reklam geliri düşer. Bu yüzden iOS'ta satın alma (reklamsız paket, şehir paketleri) daha önemli.</li>\n<li><b>Yerelleştirme:</b> App Store adı + alt başlık + 100 karakterlik anahtar kelime alanı her dil için ayrı; Türkçe ve İngilizce kayıtlarla başla.</li>\n</ul>\n</div>\n</div>",
+ "methodHtml": "<div class=\"list2\">\n<div>\n<h3>Veri nasıl toplandı</h3>\n<ul class=\"clean\">\n<li><b>Kaynak:</b> Google Play ve App Store'un herkese açık mağaza sayfaları; Node.js ile <code>google-play-scraper</code> ve <code>app-store-scraper</code>. İstekler arasında 1,1–2 sn beklendi.</li>\n<li><b>Arama:</b> 19 kelime (stack, stack tower, tower stack, building stack, tower builder, city bloxx, tower bloxx, stack 3d, block stack, skyscraper builder, crane game, kat kat, bina, kule, gökdelen, istifleme, apilar, empilhar, stapeln) × 7 ülke (tr, us, gb, de, br, in, id), her iki mağazada. Play sorgu başına en fazla ~20–30 sonuç veriyor; App Store 50.</li>\n<li><b>Komşu türler:</b> tek dokunuşlu zamanlama, blok yerleştirme ve şehir kurma için ayrı aramalar (tr ve us); her türden en yüksek talepli 15 oyun.</li>\n<li><b>Eleme:</b> Yalnızca \"oyun\" kategorisi; kule savunma, kelime, bilgi yarışması, renk sıralama gibi adı benzeyen ama türü farklı oyunlar ayıklandı. Ana grupta en az 1.000 Play indirmesi ya da 5 App Store puanı şartı aranır; \"Kat Kat\" adlı oyunlar şarttan muaf tutuldu.</li>\n<li><b>Birleştirme:</b> Aynı oyunun iki mağaza kaydı paket kimliği (bundle ID) ya da başlık + geliştirici eşleşmesiyle tek satıra indirildi.</li>\n</ul>\n</div>\n<div>\n<h3>Puanlar nasıl hesaplandı (0–10)</h3>\n<ul class=\"clean\">\n<li><b>Talep %20:</b> Play: yaklaşık indirme / çıkıştan beri ay, logaritmik (10/ay = 0, 1 milyon/ay = 10). Yalnızca App Store: puan sayısı / ay, logaritmik (0,1/ay = 0, 10.000/ay = 10).</li>\n<li><b>Canlılık %10:</b> son güncelleme ≤3 ay 10, ≤6 ay 8,5, ≤1 yıl 7, ≤2 yıl 4,5, ≤3 yıl 3, daha eski 1,5.</li>\n<li><b>Memnuniyet %10:</b> mağaza puanı (3,0 → 0, 4,8 → 10), puan sayısı azsa 5'e doğru çekilir; derin incelenen oyunlarda 50 yorumdaki 4–5 yıldız oranı %30 ağırlıkla eklenir.</li>\n<li><b>Para kazanma %15:</b> reklam + satın alma 9, yalnız satın alma 6,5, yalnız reklam 6, ücretli 4, hiçbiri 2; App Store'a özgü oyunlarda veri yok → 5.</li>\n<li><b>Rekabet %10:</b> veri setinde aynı alt türdeki oyun sayısı (n): 10 − 1,4 × log₂(n/8); Türk temalı başlıklara +1,5.</li>\n<li><b>Solo yapılabilirlik %15, Kat Kat yakınlığı %10, reklam videosu %5:</b> alt türe göre taban puan; açıklamada online/PvP, simülasyon, yüzlerce bölüm geçerse düşülür.</li>\n<li><b>Türkiye uygunluğu %5:</b> taban 4; TR aramasında çıkma +2, Türkçe açıklama +2, çevrimdışı +1, Türk teması +1.</li>\n<li><b>Karar:</b> ağırlıklı toplam 7+ TUTAR, 5–7 BELKİ, 5 altı TUTMAZ.</li>\n</ul>\n</div>\n</div>\n<h3 style=\"margin-top:20px\">Sınırlar</h3>\n<ul class=\"clean\">\n<li>Aylık talep bir ortalamadır; oyunların indirmesi zamana eşit yayılmaz (eski hitler bugün daha az indiriliyor olabilir).</li>\n<li>App Store indirme sayısı vermez; puan sayısı yalnızca bir göstergedir. İki mağazanın talep puanı aynı ölçekte değildir.</li>\n<li>Yapılabilirlik, yakınlık, video gücü ve Türkiye uygunluğu kural tabanlı tahminlerdir; mağaza verisi değildir.</li>\n<li>Gelir verisi (kazanç) mağazalarda yoktur; para kazanma puanı yalnızca modeli değerlendirir.</li>\n<li>Bütün varsayımlar <a href=\"varsayimlar.md\">varsayimlar.md</a> dosyasında.</li>\n</ul>\n",
+ "asoBoxes": [
+  {
+   "baslik": "Google Play · Türkçe",
+   "items": [
+    [
+     "Başlık (30)",
+     "Kat Kat: Kule Oyunu Türkiye"
+    ],
+    [
+     "Alternatif başlık",
+     "Kat Kat: Kule Diz, Şehir Gez"
+    ],
+    [
+     "Kısa açıklama (80)",
+     "Tek dokunuşla kat diz, Galata'yı geç! İnternetsiz, oyun ortasında reklam yok."
+    ],
+    [
+     "Anahtar kelimeler (açıklamaya doğal biçimde)",
+     "kule oyunu, kule yapma, blok dizme, bina yapma oyunu, istifleme, internetsiz oyunlar, tek dokunuş, gökdelen, İstanbul, Kapadokya, Türkiye şehirleri"
+    ]
+   ]
+  },
+  {
+   "baslik": "Google Play · English",
+   "items": [
+    [
+     "Title (30)",
+     "Kat Kat: Stack Tower Türkiye"
+    ],
+    [
+     "Short description (80)",
+     "One-tap tower stacking across Istanbul & Cappadocia. Offline, no mid-game ads."
+    ],
+    [
+     "Keywords",
+     "stack tower, tower builder, block stack, building game, stacking game, one tap, offline games, skyscraper, Istanbul, Turkey"
+    ]
+   ]
+  },
+  {
+   "baslik": "App Store · Türkçe",
+   "items": [
+    [
+     "Ad (30)",
+     "Kat Kat: Türkiye Kulesi"
+    ],
+    [
+     "Alt başlık (30)",
+     "Tek dokunuşla kule diz"
+    ],
+    [
+     "Anahtar kelime alanı (100)",
+     "kule,oyunu,blok,dizme,bina,yapma,istifleme,internetsiz,gökdelen,istanbul,kapadokya,vinç,şehir"
+    ]
+   ]
+  },
+  {
+   "baslik": "App Store · English",
+   "items": [
+    [
+     "Name (30)",
+     "Kat Kat: Stack Tower Türkiye"
+    ],
+    [
+     "Subtitle (30)",
+     "One-tap stacking, offline"
+    ],
+    [
+     "Keyword field (100)",
+     "stack,tower,builder,block,building,skyscraper,crane,city,istanbul,turkey,offline,tap,stacking"
+    ]
+   ]
+  }
+ ]
+}
