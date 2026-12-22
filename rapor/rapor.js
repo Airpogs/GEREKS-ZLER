@@ -8,6 +8,7 @@ const probe = document.createElement('i'); probe.style.display = 'none'; documen
 const css = (v, a = 1) => { probe.style.color = `var(${v})`; const m = getComputedStyle(probe).color.match(/[\d.]+/g) || [0, 0, 0]; return `rgba(${m[0]},${m[1]},${m[2]},${a})`; };
 const KCOL = {TUTAR:'--ok', 'BELKİ':'--may', TUTMAZ:'--no'};
 const LABELS = {talep:'Talep', canlilik:'Canlılık', memnuniyet:'Memnuniyet', para:'Para kazanma', rekabet:'Rekabet (az klon)', yapilabilirlik:'Solo yapılabilirlik', yakinlik:'Kat Kat yakınlığı', video:'Reklam videosu', turkiye:'Türkiye uygunluğu'};
+const IMG = window.IMG || {}; const im = p => esc(IMG[p] || p);
 const G = R.games;
 const KK = G.find(g => g.kk);
 
@@ -91,7 +92,7 @@ function renderTable() {
   $('tmore').style.display = a.length > tShown ? '' : 'none';
   $('tbl').tBodies[0].innerHTML = a.slice(0, tShown).map(g => `<tr class="${g.kk ? 'kkrow' : ''}">
     <td class="num">${g.s}</td>
-    <td>${g.ic ? `<img class="ic" loading="lazy" src="${esc(g.ic)}" alt="">` : ''}</td>
+    <td>${g.ic ? `<img class="ic" loading="lazy" src="${im(g.ic)}" alt="">` : ''}</td>
     <td class="name"><a href="#k-${esc(g.k)}">${esc(g.ad)}</a><small>${esc(g.gel)}</small></td>
     <td><span class="tag ${g.kr}">${g.kr}</span></td>
     <td class="num"><b>${fmt1(g.t)}</b></td>
@@ -113,7 +114,7 @@ addEventListener('claude:export', e => e.detail.setRows('#tbl', rows.map(g => ({
 
 // kartlar
 function card(g, deep) {
-  const shots = [0, 1, 2].map(i => g.ss && g.ss[i] ? `<img loading="lazy" src="${esc(g.ss[i])}" alt="${esc(g.ad)} ekran görüntüsü ${i + 1}">` : '<div class="none">görsel yok</div>').join('');
+  const shots = [0, 1, 2].map(i => g.ss && g.ss[i] ? `<img loading="lazy" src="${im(g.ss[i])}" alt="${esc(g.ad)} ekran görüntüsü ${i + 1}">` : '<div class="none">görsel yok</div>').join('');
   const bars = Object.entries(LABELS).map(([k, l]) => `<span>${l}</span><span class="b"><i style="width:${g.pu[k] * 10}%"></i></span><span class="v">${fmt1(g.pu[k])}</span>`).join('');
   const d = g.d;
   const deepH = deep && d ? `<dl class="deep">
@@ -127,7 +128,7 @@ function card(g, deep) {
   </dl>` : '';
   const links = [g.url ? `<a href="${esc(g.url)}">Google Play</a>` : '', g.iurl ? `<a href="${esc(g.iurl)}">App Store</a>` : ''].filter(Boolean).join(' · ');
   return `<article class="card${g.kk ? ' kk' : ''}" id="k-${esc(g.k)}">
-    <div class="ch">${g.ic ? `<img loading="lazy" src="${esc(g.ic)}" alt="">` : '<span></span>'}<div><h3>${g.s}. ${esc(g.ad)}</h3><span class="small mute">${esc(g.gel)} · ${esc(g.tur)}</span></div><div class="sc">${fmt1(g.t)}<br><span class="tag ${g.kr}">${g.kr}</span></div></div>
+    <div class="ch">${g.ic ? `<img loading="lazy" src="${im(g.ic)}" alt="">` : '<span></span>'}<div><h3>${g.s}. ${esc(g.ad)}</h3><span class="small mute">${esc(g.gel)} · ${esc(g.tur)}</span></div><div class="sc">${fmt1(g.t)}<br><span class="tag ${g.kr}">${g.kr}</span></div></div>
     <div class="shots">${shots}</div>
     <div class="facts"><span>${g.bant ? 'Play ' + esc(g.bant) : 'Play: veri yok'}</span><span>${g.ay != null ? '≈' + fmt(g.ay) + '/ay' : g.iay != null ? 'iOS ' + fmt1(g.iay) + ' puan/ay' : ''}</span><span>${g.p != null ? '★ ' + fmt1(g.p) : g.ip != null ? 'iOS ★ ' + fmt1(g.ip) : 'puan yok'}</span><span>Çıkış ${g.cik || 'veri yok'}</span><span>Güncelleme ${g.gun || 'veri yok'}</span><span>${esc(model(g))}</span></div>
     <div class="bars">${bars}</div>
