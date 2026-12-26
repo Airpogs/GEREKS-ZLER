@@ -10,7 +10,7 @@ Bu rehber, test planının (`rapor/test-plani.md`) **Adım 0**'ı. Amaç, oyuncu
 |---|---|
 | Oyundaki ölçüm kodu (`www/js/track.js`) | ✅ Hazır, kapalı duruyor. 20 olay kaydediliyor: oyun başı/sonu, kat sayısı, şehir açma, reklam, satın alma… |
 | Açma betiği (`tools/firebase/enable.sh`) | ✅ Hazır |
-| Bugünkü kodla Firebase açıkken derleme | ⏳ 26 Aralık'ta yeniden kontrol ediliyor (sonucu sohbette yazacağım) |
+| Bugünkü kodla Firebase açıkken derleme | ✅ 26 Aralık'ta `main` (1.2.0) üzerinde deneme dosyasıyla derlendi, başarılı ([kontrol](https://github.com/Airpogs/kat-kat/actions/runs/51920018293)) |
 | Ayarlar → "Kullanım verileri" düğmesi | ✅ Hazır. Firebase açılınca kendiliğinden görünür, varsayılan olarak açık. |
 | Gizlilik politikası (`site/privacy.html`) | ✅ Firebase'i zaten anlatıyor |
 | Veri güvenliği formu için ne işaretleneceği | ✅ `store/play-console.md` içinde yazılı (aşağıda da var) |
