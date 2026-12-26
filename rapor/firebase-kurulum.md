@@ -68,9 +68,7 @@ Bu ayarları **ilk oyuncular gelmeden önce** yap. Sadece yapıldıkları andan 
 2. `tools/firebase/enable.sh` betiğini çalıştıracağım. Betik eklentileri kurar, Crashlytics'i ekler ve `FIREBASE_ON` ayarını `true` yapar.
 3. Derleme kontrolünü gerçek dosyayla tekrar çalıştıracağım.
 4. Değişikliği `main`'e alacağım ve imzalı mağaza dosyasını (AAB) GitHub'da derleteceğim. Her zamanki gibi `aab` dalına gelecek.
-5. Sürüm numarası:
-   - **1.2.0 henüz Play Console'a yüklenmediyse:** Yeni dosya yine 1.2.0 olur, sadece derleme numarası artar. Elindeki 1018 numaralı dosyayı yükleme, yenisini yükle.
-   - **1.2.0 zaten yüklendiyse ya da incelemedeyse:** Sürümü 1.2.1 yaparım.
+5. Sürüm **1.2.1** olacak, çünkü 1.2.0 25 Aralık'ta yayına çıktı. Hazırlık `kat-kat` deposundaki `firebase-1.2.1` dalında duruyor: sürüm numarası 1.2.1 yapıldı ve Play Console "Yenilikler" metni (`store/surum-1.2.1.md`) yazıldı. Firebase'in kendisi dosya gelince bu dalda açılacak.
 
 ## 5. Yükledikten sonra senin yapacakların
 

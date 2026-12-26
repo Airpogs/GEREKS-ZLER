@@ -4,7 +4,7 @@ Son güncelleme: 26 Aralık 2026. Karakter sayıları betikle kontrol edildi, he
 
 > **Düzeltme:** Bu dosyanın 25 Aralık'taki ilk hali, mağazada yayında olan 1.1.5 sürümünün açıklamasına (12 şehir, 18 rozet) dayanıyordu. `kat-kat` deposundaki oyunda ise 29 şehir, Türkiye haritası, kartpostal albümü ve 51 rozet var. Bu yeni hal, senin `store/listing.md` dosyandaki metnin üstüne kurulu.
 >
-> **Ne zaman yapıştırılacak:** 1.2.0 sürümüyle aynı gün. Metinde 29 şehir yazdığı için eski sürüm yayındayken kullanma.
+> **Ne zaman yapıştırılacak:** Hemen. 1.2.0 (29 şehir) 25 Aralık'ta yayına çıktı ama mağaza sayfasında hâlâ 12 şehirli eski metin duruyor (26 Aralık'ta kontrol edildi).
 
 ## Neden bu başlık?
 

@@ -31,7 +31,7 @@ Oyunda istatistik altyapısı hazır ama **kapalı** (`www/js/track.js` içinde 
 3. **Firebase'i oyunda aç.** `kat-kat` deposunda Claude Code'a şunu yaz: *"google-services.json dosyasını ekledim, tools/firebase/enable.sh ile Firebase'i aç ve yeni sürümü derle."* Betik hazır, bir kere çalışması yeter.
 4. **Veri güvenliği formunu güncelle.** Play Console → Uygulama içeriği → Veri güvenliği. Ne işaretleneceği `store/play-console.md` dosyasında "Firebase açıldığında" başlığı altında yazıyor. Gizlilik politikan (`site/privacy.html`) Firebase'i zaten anlatıyor.
 5. **Firebase'de iki ayar yap.** Analytics → **Özel tanımlar**: `floors` parametresini *özel metrik*, `city` parametresini *özel boyut* olarak ekle. Bunu yapmazsan "oyuncular kaçıncı katta bırakıyor" sorusunu raporlarda göremezsin. Ayar sadece eklendiği andan sonraki verilere işler, bu yüzden en başta yap.
-6. **Yayınla.** 1.2.0'ı Firebase açık olarak yayınla. Yeni mağaza metnini (`rapor/magaza-metni.md`) aynı gün yapıştır.
+6. **Yayınla.** Firebase **1.2.1** sürümüyle gelecek (1.2.0 25 Aralık'ta yayına çıktı). Yeni mağaza metnini (`rapor/magaza-metni.md`) beklemeden **hemen** yapıştırabilirsin. Mağazada hâlâ 12 şehirli eski metin duruyor, oyunda ise 29 şehir var.
 7. **Kontrol et.** Kendi telefonunda bir oyun oyna. Firebase → Analytics → **Gerçek zamanlı** ekranında `game_start` ve `game_over` görünüyorsa tamam.
 
 > **Test boyunca oyunu güncelleme** (çökme düzeltmesi hariç). Sürüm değişirse sonuçların hangi sürüme ait olduğu karışır.
